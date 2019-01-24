@@ -11,4 +11,3 @@ After the installation process, three desktop icons should appear. Click "FRC VS
 After you open VS Code, you will likely see this screen:
 
 <a href="https://imgur.com/cskq1cr"><img src="https://i.imgur.com/cskq1cr.jpg" title="source: imgur.com" /></a>
-
