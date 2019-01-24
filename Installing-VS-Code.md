@@ -1,0 +1,1 @@
+VS Code is the software we use to code and upload to the robot. It is a little bit tricky to download but this page will go step by step on how to download VS Code.
