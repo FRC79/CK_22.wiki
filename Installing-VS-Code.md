@@ -4,10 +4,20 @@ _Note: if you are Windows 7, the .NET framework is required for installing, whic
 
 The download links are found [here](https://github.com/wpilibsuite/allwpilib/releases).
 
-After the installation process, three desktop icons should appear. Click "FRC VS Code 2019".
+Three desktop icons should appear after the installation process is over. Click "FRC VS Code 2019".
 
 <a href="https://imgur.com/wrI7ydi"><img src="https://i.imgur.com/wrI7ydi.jpg" title="source: imgur.com" /></a>
 
-After you open VS Code, you will likely see this screen:
+When you click the VS Code icon, you will likely see this screen:
 
 <a href="https://imgur.com/cskq1cr"><img src="https://i.imgur.com/cskq1cr.jpg" title="source: imgur.com" /></a>
+
+In the top right corner, click the brown icon with a "W" on it:
+
+<a href="https://imgur.com/EKkq49h"><img src="https://i.imgur.com/EKkq49h.jpg" title="source: imgur.com" /></a>
+
+A popup should appear in the middle when you click the "W" icon. Now click new project and this screen will pop up.
+
+<a href="https://imgur.com/OJ1YzzK"><img src="https://i.imgur.com/OJ1YzzK.jpg" title="source: imgur.com" /></a>
+
+Choose the type of project and name for the project and verify the folder location, type the team number and press "Generate Project".
