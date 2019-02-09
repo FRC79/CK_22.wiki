@@ -5,3 +5,7 @@
 4. Click the download link which is a zip file highlighted in blue
 5. Create a free National Instruments account if it asks you to do so
 6. After the zipped file downloads, extract it, and open the file called "setup.exe"
+![Shows where setup.exe file is within download folder](https://i.imgur.com/Y4UFQpL.png)
+7. In the Full Name box type in your full name. In the Organization Box type in Team 79 Krunch. In the Serial Number Box type in the Voucher Code that the coach will give you from the Password/Voucher section of the Team Registration System website 
+![](https://i.imgur.com/vSvNK0L.png)
+8. After the download, navigate to the installed folder, and create desktop icons for the Driver Station and FRC Radio Configuration Utilities
