@@ -1,8 +1,8 @@
-VS Code is the Integrated Development Enviornment (IDE) we use to write code and upload it to the robot. It is a little bit tricky to download but this page will go step by step on how to download and use VS Code.
+VS Code is the Integrated Development Environment (IDE) we use to write code and upload it to the robot. It is a little bit tricky to download but this page will go step by step on how to download and use VS Code.
 
 _Note: if you are Windows 7, the .NET framework is required for installing, which is found [here](https://support.microsoft.com/en-us/help/3151800/the-net-framework-4-6-2-offline-installer-for-windows)._
 
-The download links are found [here](https://github.com/wpilibsuite/allwpilib/releases).
+The download links are found [here](https://github.com/wpilibsuite/allwpilib/releases). Scroll to the bottom of the page to find them. 
 
 Three desktop icons should appear after the installation process is over. Click "FRC VS Code 2019".
 
