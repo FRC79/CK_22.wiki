@@ -16,8 +16,9 @@ To start, enter the following command into the terminal "git init" (none of this
 
 a useful command for downloading code from GitHub to your computer is "git clone 'repository URL'" it will fill the path you are currently editing with all of the files and folders from the repository automatically.
 
+> remember that by default the code will download to the path C:\Users\userName\FolderName
 
->see the list of commands below for further reference 
+**>see the list of commands below for further reference **
 
 git add 'filename' -- Add one or more files to staging (index)
 
