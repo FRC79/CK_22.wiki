@@ -1,12 +1,12 @@
 Git is a tool we use to pull code to and from GitHub. Git comes as both an application for your desktop, as well an extension in visual studio code. 
 
 
-**>Installing Git Bash and Git Project Manager** 
+**>Installing Git Bash and GitHub Pull Requests** 
 
-you can install the Git Bash application by visiting https://git-scm.com/downloads and selecting the download for your operating system
+you can install the Git Bash application by visiting https://git-scm.com/downloads and selecting the download for your operating system ( make sure that after it is installed you restart VS Code, otherwise you will not be able to find the commands)
 
-You can install the Git Project manager through Visual Code Studio in the form of an extension. Navigate to the extension search bar and search for "Git Project Manager" and install the first result.
-<a href="https://imgur.com/bIQCzfi"><img src="https://i.imgur.com/bIQCzfi.png" title="source: imgur.com" /></a>)
+You can install GitHub Pull Requests through Visual Code Studio in the form of an extension. Navigate to the extension search bar and search for "GitHub Pull Requests" and install the first result.
+<a href="https://imgur.com/ImoKaIn"><img src="https://i.imgur.com/ImoKaIn.png" title="source: imgur.com" /></a>
 
 **>Using Git**
 
