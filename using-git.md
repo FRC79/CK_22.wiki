@@ -14,5 +14,5 @@ when using the git extension, you will send commands through the terminal. In VS
                                                                    
 To start, enter the following command into the terminal "git init" (none of this will work if this step is not completed)
 
-a useful command for downloading code from GitHub to your computer is "git clone <repository URL>" it will fill the path you are currently editing with all of the files and folders from the repository automatically.
+a useful command for downloading code from GitHub to your computer is "git clone 'repository URL'" it will fill the path you are currently editing with all of the files and folders from the repository automatically.
 
