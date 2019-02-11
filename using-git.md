@@ -18,7 +18,7 @@ a useful command for downloading code from GitHub to your computer is "git clone
 
 > remember that by default the code will download to the path C:\Users\userName\FolderName
 
-**>see the list of commands below for further reference **
+**>see the list of commands below for further reference**
 
 git add 'filename' -- Add one or more files to staging (index)
 
