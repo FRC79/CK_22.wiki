@@ -16,7 +16,7 @@ In the top right corner, click the brown icon with a "W" on it:
 
 <a href="https://imgur.com/EKkq49h"><img src="https://i.imgur.com/EKkq49h.jpg" title="source: imgur.com" /></a>
 
-A popup should appear in the middle when you click the "W" icon. Now click new project and this screen will pop up.
+A popup should appear in the middle when you click the "W" icon. Now search for "Create a new project" in the search bar.
 
 <a href="https://imgur.com/OJ1YzzK"><img src="https://i.imgur.com/OJ1YzzK.jpg" title="source: imgur.com" /></a>
 
