@@ -18,3 +18,6 @@
 * Rainbow: Lots of colors appear 
 * Checkerboard: Two-color checkerboard rolls across screen
 * Crosslines: Two different colored lines move across screen in different directions.
+
+# The Code
+The Sponsor list is copied from VS code and put into Lights Simulator file in eclipse (Main.java) Put current data into file to keep updated. Copy and paste it into file.
