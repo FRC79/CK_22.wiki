@@ -35,3 +35,6 @@ here is an example of what these in use may look like:
 IntakeInButton.whileHeld(new IntakeIn());
 ```
 <br/>  in this example as long as the button "IntakeInButton" is pressed the command "IntakeIn()" will keep getting run
+
+# here is an example of what your setup may look like:
+
