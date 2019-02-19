@@ -7,6 +7,8 @@
 [ Installing and using git](#Installing_and_using_git) 
 
 [ Downloading firmware for Talons and Victors](#Downloading_firmware_for_Talons_and_Victors)
+
+[ Using Phoenix Tuner to Update Firmware for Motor Speed Controllers and Adding CTRE Libraries to VS Code](#Using_Phoenix_Tuner_to_Update_Firmware_for_Motor_Speed_Controllers_and_Adding_CTRE_Libraries_to_VS_Code)
 <a name="headers"/>
 
 
@@ -114,3 +116,34 @@ The firmware files for the TalonSRX and the VictorSPX should be found in the Thi
 
 The latest firmware files at the time this documentation was published is highlighted in the following screenshot.
 <img src="https://i.imgur.com/tdB2Z6W.png" width="700" height="550">
+
+## Using_Phoenix_Tuner_to_Update_Firmware_for_Motor_Speed_Controllers_and_Adding_CTRE_Libraries_to_VS_Code
+
+## Updating Firmware for Motor Speed Controllers
+
+1. Open the Phoenix Tuner application which should be on your desktop currently if you followed the previous instructions. The main page of the application looks like this.  
+
+<img src="https://i.imgur.com/nkJgNjr.png">
+
+2. Make sure your laptop is connected to the roboRIO using USB. Click the "Install Phoenix Library/Diagnostics" button and wait for it to complete. It should look like the following after this: 
+
+<img src="https://i.imgur.com/JmPBMLp.png">
+
+3. Navigate to the CAN Devices tab where you able to individually access each TalonSRX, VictorSPX, the Power Distribution Panel, and Pneumatics Control Module. The following is a screenshot from the CAN Devices tab for the ProtoBot: 
+
+<img src="https://i.imgur.com/Toaz5z1.png">
+
+4. In order to update the Firmware for a Talon, select the Talon and in the Field Upgrade Device Firmware box select the correct firmware file. Then hit update Device. Repeat this for all Talons and Victors. The instruction on how to download the firmwawre can be found on the previous page. 
+
+**The goal is for each individual Talon and Victor to have its own unique ID number. This ID number should match the ID number set in the RobotMap file of the code.**
+
+For example, in the RobotMap file the Front Left Talon is set to ID 1. Navigate to the talon that is controlling the front left drive motor on the Phoenix Tuner software and ensure that it's ID number is set to 1. 
+
+<img src="https://i.imgur.com/BKZozji.png">
+
+5. Talk with the Electrical Lead to figure out which Talon and Victor is going to be used for which purpose. Set names of them accordingly in the Phoenix Tuner app and inside the RobotMap file inside of the code.
+
+6. Click the "Blink" button for a selected Talon and the lights on it should flicker more rapidly than usual. Give the arbitrary ID that you assigned to it in the RobotMap and give it a descriptive name and indicative of its function. Then hit "Change ID" and "Change Name". Repeat this process for all the Talons and Victors. 
+
+
+
