@@ -1,5 +1,5 @@
 
-##### Table of Contents  
+### Table of Contents  
 [ Installing FRC Update Suite (Driver station)](#Installing_FRC_Update_Suite)
 
 [ Installing VS Code](#Installing_VS_Code) 
