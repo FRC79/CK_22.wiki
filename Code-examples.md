@@ -36,5 +36,24 @@ IntakeInButton.whileHeld(new IntakeIn());
 ```
 <br/>  in this example as long as the button "IntakeInButton" is pressed the command "IntakeIn()" will keep getting run
 
-# here is an example of what your setup may look like:
+ here is an example of what your setup may look like:
+``` java 
+public class OI {
+     public Joystick driver = new Joystick(0);
+     public Joystick operator = new Joystick(1);
+
+     public Button grip = new JoystickButton(operator, 5);
+     public Button unGrip = new JoystickButton(operator, 6);
+
+     public Button goUp = new JoystickButton(driver, 2);
+     public Button goDown = new JoystickButton(driver, 3);
+
+     public OI() {
+	grip.whileHeld(new Grip());
+	unGrip.whileHeld(new UnGrip());
+        goUp.whenPressed(new ElevatorUp());
+        goDown.whenPressed(new ElevatorDown());
+     }
+}
+```
 
