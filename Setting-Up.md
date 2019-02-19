@@ -1,24 +1,18 @@
-
-### Table of Contents  
+### Table_of_Contents 
 [ Installing FRC Update Suite (Driver station)](#Installing_FRC_Update_Suite)
 
-[ Installing VS Code](#Installing_VS_Code) 
+[ Installing VS Code](#Installing_VS_Code)
 
 [ Installing and using git](#Installing_and_using_git) 
 
 [ Downloading firmware for Talons and Victors](#Downloading_firmware_for_Talons_and_Victors)
 
-[ Using Phoenix Tuner to Update Firmware for Motor Speed Controllers and Adding CTRE Libraries to VS Code](#Using_Phoenix_Tuner_to_Update_Firmware_for_Motor_Speed_Controllers_and_Adding_CTRE_Libraries_to_VS_Code)
+[ Using Phoenix Tuner to Update Firmware for Motor Speed Controllers](#Using_Phoenix_Tuner_to_Update_Firmware_for_Motor_Speed_Controllers)
 
+[ Adding CTRE Libraries to VS Code](#Adding_CTRE_Libraries_to_VS_Code)
 
 ***
-
-
-
-
-
-## Installing_FRC_Update_Suite
-
+## Installing_FRC_Update_Suite <br/>[[Back to Top]](#Table_of_Contents)
 1. Open Google Chrome
 2. Search "national instruments frc update suite" and click on the first link
 3. The link for 2019 is "http://www.ni.com/download/first-robotics-software-2017/7904/en/"
@@ -35,8 +29,7 @@
 
 
 ***
-
-## Installing_VS_Code
+## Installing_VS_Code <br/>[Back to Top](#Table_of_Contents)
 
 VS Code is the Integrated Development Environment (IDE) we use to write code and upload it to the robot. It is a little bit tricky to download but this page will go step by step on how to download and use VS Code.
 
@@ -64,7 +57,7 @@ Choose the type of project and name for the project and verify the folder locati
 
 ***
 
-## Installing_and_using_git
+## Installing_and_using_git <br/>[[Back to Top]](#Table_of_Contents)
 
 Git is a tool we use to pull code to and from GitHub. Git comes as both an application for your desktop, as well an extension in visual studio code. 
 
@@ -99,9 +92,7 @@ git commit -m "Commit message"  -- Commit changes to head (but not to the remote
 git status -- List the files you've changed and those you still need to add or commit
 
 ***
-
-
-## Downloading_firmware_for_Talons_and_Victors
+## Downloading_firmware_for_Talons_and_Victors <br/>[[Back to Top]](#Table_of_Contents)
 
 Talons and Victors are small black boxes made by Cross the Road Electronics that control the speed signals that are sent to the motors. 
 
@@ -127,9 +118,7 @@ The latest firmware files at the time this documentation was published is highli
 <img src="https://i.imgur.com/tdB2Z6W.png" width="700" height="550">
 
 ***
-
-## Using_Phoenix_Tuner_to_Update_Firmware_for_Motor_Speed_Controllers_and_Adding_CTRE_Libraries_to_VS_Code
-
+## Using_Phoenix_Tuner_to_Update_Firmware_for_Motor_Speed_Controllers <br/>[[Back to Top]](#Table_of_Contents)
 # Updating Firmware for Motor Speed Controllers
 
 1. Open the Phoenix Tuner application which should be on your desktop currently if you followed the previous instructions. The main page of the application looks like this.  
@@ -148,13 +137,8 @@ The latest firmware files at the time this documentation was published is highli
 
 **The goal is for each individual Talon and Victor to have its own unique ID number. This ID number should match the ID number set in the RobotMap file of the code.**
 
-For example, in the RobotMap file the Front Left Talon is set to ID 1. Navigate to the talon that is controlling the front left drive motor on the Phoenix Tuner software and ensure that it's ID number is set to 1. 
+5. Talk to the electrical lead. He or she will have a specific talon wired to each motor. For example, one talon might be wired to the Front Left Drive motor. Go through all the talons in the Phoenix Tuner CAN Devices list. Click the "Blink" button for a selected Talon and the lights on it should flicker more rapidly than usual. Give the arbitrary ID that you assigned to it in the RobotMap and hit "Change ID". Also, give it a descriptive name that is indicative of its function. Then hit "Change Name". Repeat this process for all the Talons and Victors. 
+
+For example, in the RobotMap file the Front Left Talon is set to ID 1. Navigate to the talon that is controlling the front left drive motor on the Phoenix Tuner software and ensure that it's ID1.  number is set to 1. 
 
 <img src="https://i.imgur.com/BKZozji.png">
-
-5. Talk with the Electrical Lead to figure out which Talon and Victor is going to be used for which purpose. Set names of them accordingly in the Phoenix Tuner app and inside the RobotMap file inside of the code.
-
-6. Click the "Blink" button for a selected Talon and the lights on it should flicker more rapidly than usual. Give the arbitrary ID that you assigned to it in the RobotMap and give it a descriptive name and indicative of its function. Then hit "Change ID" and "Change Name". Repeat this process for all the Talons and Victors. 
-
-
-
