@@ -16,7 +16,7 @@ this is creating your own instance of the Joystick class.
 once you have your controller, you can begin to create buttons for it.
 First you should create the button in public class OI with a similar structure to how you made the joystick
 ``` java
-public Button name = new JoystickButton(name of the controller you're talking about, button#);
+public Button name = new JoystickButton(name of the controller, button#);
 ```
 you can get a button's number by plugging in the controller and starting the driver station. go to USB devices and click on the controller, when you press the desired button it will display itself on screen, count up to see which it is and use that.
 
