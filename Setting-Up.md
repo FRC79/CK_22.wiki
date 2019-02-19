@@ -9,7 +9,10 @@
 [ Downloading firmware for Talons and Victors](#Downloading_firmware_for_Talons_and_Victors)
 
 [ Using Phoenix Tuner to Update Firmware for Motor Speed Controllers and Adding CTRE Libraries to VS Code](#Using_Phoenix_Tuner_to_Update_Firmware_for_Motor_Speed_Controllers_and_Adding_CTRE_Libraries_to_VS_Code)
-<a name="headers"/>
+
+
+***
+
 
 
 
@@ -30,6 +33,8 @@
 9. The Driver Station should be located in the This PC > Windows (C:) > Program Files (x86) > FRC Driver Station Folder
 ![](https://i.imgur.com/7FJJnjx.png)
 
+
+***
 
 ## Installing_VS_Code
 
@@ -56,6 +61,8 @@ A popup should appear in the middle when you click the "W" icon. Now search for 
 <a href="https://imgur.com/OJ1YzzK"><img src="https://i.imgur.com/OJ1YzzK.jpg" title="source: imgur.com" /></a>
 
 Choose the type of project and name for the project and verify the folder location, type the team number and press "Generate Project".
+
+***
 
 ## Installing_and_using_git
 
@@ -91,6 +98,8 @@ git commit -m "Commit message"  -- Commit changes to head (but not to the remote
 
 git status -- List the files you've changed and those you still need to add or commit
 
+***
+
 
 ## Downloading_firmware_for_Talons_and_Victors
 
@@ -117,9 +126,11 @@ The firmware files for the TalonSRX and the VictorSPX should be found in the Thi
 The latest firmware files at the time this documentation was published is highlighted in the following screenshot.
 <img src="https://i.imgur.com/tdB2Z6W.png" width="700" height="550">
 
+***
+
 ## Using_Phoenix_Tuner_to_Update_Firmware_for_Motor_Speed_Controllers_and_Adding_CTRE_Libraries_to_VS_Code
 
-## Updating Firmware for Motor Speed Controllers
+# Updating Firmware for Motor Speed Controllers
 
 1. Open the Phoenix Tuner application which should be on your desktop currently if you followed the previous instructions. The main page of the application looks like this.  
 
