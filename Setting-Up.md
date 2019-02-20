@@ -135,10 +135,18 @@ The latest firmware files at the time this documentation was published is highli
 
 <img src="https://i.imgur.com/Toaz5z1.png">
 
-4. In order to update the Firmware for a Talon, select the Talon and in the Field Upgrade Device Firmware box select the correct firmware file. Then hit update Device. Repeat this for all Talons and Victors. The instruction on how to download the firmwawre can be found on the previous page. 
+4. In order to update the Firmware for a Talon, select the Talon and in the Field Upgrade Device Firmware box select the correct firmware file. Then hit update Device. Repeat this for all Talons and Victors. The instruction on how to download the firmware can be found on the previous page. 
 
 **The goal is for each individual Talon and Victor to have its own unique ID number. This ID number should match the ID number set in the RobotMap file of the code.**
 
-5. Talk to the electrical lead. He or she will have a specific talon wired to each motor. For example, one talon might be wired to the Front Left Drive motor. Go through all the talons in the Phoenix Tuner CAN Devices list. Click the "Blink" button for a selected Talon and the physical lights on it should flicker more rapidly than usual. Give the arbitrary ID that you assigned to it in the RobotMap and hit "Change ID". Also, give it a descriptive name that is indicative of its function. Then hit "Change Name". Repeat this process for all the Talons and Victors. 
+5. Talk to the electrical lead. He or she will have a specific talon wired to each motor. For example, one talon might be wired to the Front Left Drive motor. Go through all the talons in the Phoenix Tuner CAN Devices list. Click the "Blink" button for a selected Talon and the physical lights on it should flicker more rapidly than usual. In the RobotMap.java file you should have assigned each talon an arbitrary ID. For example, in the RobotMap.java file, if you set the Front left talon equal to ID 1 make sure you set the ID for the Front Left Talon on Phoenix Tuner to 1. Then hit "Change ID". Also, give it a descriptive name that is indicative of its function. Then hit "Change Name". Repeat this process for all the Talons and Victors. 
  
 <img src="https://i.imgur.com/BKZozji.png">
+
+## Adding_CTRE_Libraries_to_VS_Code
+[[Back to Top]](#Table_of_Contents)
+1. Open up your robot code folder in VS Code. 
+2. Click on the W icon in the top right area of your screen.
+3. Search for "Manage Vendor Libraries".
+4. At the top of your screen, a menu will appear. Select “Install new libraries (offline)”.
+5. The menu will now display a list of vendor libraries you can install. Check “CTRE Phoenix”, then click “OK”.
