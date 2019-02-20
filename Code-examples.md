@@ -2,6 +2,8 @@
 
 [Using Buttons and the Oi file](#Using_Buttons_and_the_Oi_file)
 
+[The command structure](#The_command_structure)
+
 ***
 
 ## Using_Buttons_and_the_OI_file
@@ -56,4 +58,16 @@ public class OI {
      }
 }
 ```
+***
+
+## The_command_structure 
+
+#> creating a new command
+     To create a new command, right click on the commands folder and select "Create new class/command" the type in command and hit enter, then you will need to type in the name for your command and hit enter.
+     you will notice that the file is made with some code already inside it, these are all function for you to structure your command.
+     Make sure to read the comments before and in each function to discover its purpose.
+
+#> parent functions 
+     when you create a command it is important to note that all of the listed functions have a parent in the library, and if you delete an unneeded function from your command it will default to its parent.
+     One common example of this is the interrupted() function, it serves to halt the command if it returns true, however if you are making a command that only runs once and has no need to be interrupted, you can delete it from the file and it will default to it's parent which simply ends the command. 
 
